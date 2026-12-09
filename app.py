@@ -59,8 +59,10 @@ if submit_button:
                 response = client.chat.completions.create(
                     model="gpt-6-luna",  # OpenAI retires older models; update here when that happens
                     messages=[{"role": "user", "content": prompt}],
-                    temperature=0.7,
-                    max_tokens=300
+                    # Newer models "think" before answering, and that thinking
+                    # counts toward this cap — so it needs room. You only pay
+                    # for what's actually used.
+                    max_completion_tokens=2000,
                 )
                 recommendation = response.choices[0].message.content
                 st.success("Here's my recommendation:")

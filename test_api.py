@@ -20,7 +20,7 @@ try:
         messages=[
             {"role": "user", "content": "Say hello briefly."}
         ],
-        max_tokens=10
+        max_completion_tokens=500,
     )
     print("API call successful!")
     print(f"Response: {response.choices[0].message.content}")
