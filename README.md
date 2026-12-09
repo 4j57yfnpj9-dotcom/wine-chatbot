@@ -1,6 +1,6 @@
 # 🍷 Wine Recommendation Chatbot
 
-An AI-powered wine recommendation engine built with Streamlit and OpenAI's GPT-3.5-turbo.
+An AI-powered wine recommendation engine built with Streamlit and OpenAI's GPT-6 Luna.
 
 ## Features
 • Sommelier-level recommendations
@@ -19,7 +19,7 @@ Enter food, budget, and preferences. Get wine recommendations!
 
 ## Tech Stack
 • Streamlit
-• OpenAI API (GPT-3.5-turbo)
+• OpenAI API (GPT-6 Luna)
 • Python
 
 ## Author

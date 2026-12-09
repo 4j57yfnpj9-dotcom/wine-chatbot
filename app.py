@@ -57,7 +57,7 @@ if submit_button:
         try:
             with st.spinner("Finding the perfect wine..."):
                 response = client.chat.completions.create(
-                    model="gpt-3.5-turbo",
+                    model="gpt-6-luna",  # OpenAI retires older models; update here when that happens
                     messages=[{"role": "user", "content": prompt}],
                     temperature=0.7,
                     max_tokens=300
